@@ -1,0 +1,14 @@
+C:\Users\bem2\Downloads\cistyZuby\cistyZuby\cistyZuby\bin\Debug\net10.0\cistyZuby.exe
+C:\Users\bem2\Downloads\cistyZuby\cistyZuby\cistyZuby\bin\Debug\net10.0\cistyZuby.deps.json
+C:\Users\bem2\Downloads\cistyZuby\cistyZuby\cistyZuby\bin\Debug\net10.0\cistyZuby.runtimeconfig.json
+C:\Users\bem2\Downloads\cistyZuby\cistyZuby\cistyZuby\bin\Debug\net10.0\cistyZuby.dll
+C:\Users\bem2\Downloads\cistyZuby\cistyZuby\cistyZuby\bin\Debug\net10.0\cistyZuby.pdb
+C:\Users\bem2\Downloads\cistyZuby\cistyZuby\cistyZuby\obj\Debug\net10.0\cistyZuby.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bem2\Downloads\cistyZuby\cistyZuby\cistyZuby\obj\Debug\net10.0\cistyZuby.AssemblyInfoInputs.cache
+C:\Users\bem2\Downloads\cistyZuby\cistyZuby\cistyZuby\obj\Debug\net10.0\cistyZuby.AssemblyInfo.cs
+C:\Users\bem2\Downloads\cistyZuby\cistyZuby\cistyZuby\obj\Debug\net10.0\cistyZuby.csproj.CoreCompileInputs.cache
+C:\Users\bem2\Downloads\cistyZuby\cistyZuby\cistyZuby\obj\Debug\net10.0\cistyZuby.dll
+C:\Users\bem2\Downloads\cistyZuby\cistyZuby\cistyZuby\obj\Debug\net10.0\refint\cistyZuby.dll
+C:\Users\bem2\Downloads\cistyZuby\cistyZuby\cistyZuby\obj\Debug\net10.0\cistyZuby.pdb
+C:\Users\bem2\Downloads\cistyZuby\cistyZuby\cistyZuby\obj\Debug\net10.0\cistyZuby.genruntimeconfig.cache
+C:\Users\bem2\Downloads\cistyZuby\cistyZuby\cistyZuby\obj\Debug\net10.0\ref\cistyZuby.dll
