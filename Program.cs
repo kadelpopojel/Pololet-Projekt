@@ -12,7 +12,7 @@ class Program
         bool hraZkoncila = false;
         Console.Clear();
         Console.CursorVisible = false;
-        Hrac hrac = new Hrac(8,"Martin",20,5,0,plocha);
+        Hrac hrac = new Hrac(8,"Petr",20,5,0,plocha);
         //nepritele musim pridavat vzestupne jinak nefunguji hp
         Nepritel n = new Nepritel(10,1,2,1,plocha);
         Nepritel h = new Nepritel(10,1,2,6,plocha);
